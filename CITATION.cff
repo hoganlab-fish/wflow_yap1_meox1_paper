@@ -1,11 +1,10 @@
 cff-version: 1.2.0
-message: "If you use any software from this project, please cite it as below."
-type: article
-title: "Hippo signaling regulates Meox1 to control venous sprouting and lymphangiogenesis"
-journal: "Nature Cardiovascular Research"
-year: 2026
-doi: 10.1038/s44161-026-00906-3
-url: https://doi.org/10.1038/s44161-026-00906-3
+message: "If you use this code, please cite the article below."
+type: software
+title: "wflow_yap1_meox1_paper: analysis code for Kobayashi et al. 2026"
+repository-code: "https://github.com/hoganlab-fish/wflow_yap1_meox1_paper"
+url: "https://hoganlab-fish.github.io/wflow_yap1_meox1_paper/"
+license: MIT
 authors:
   - family-names: Kobayashi
     given-names: Sakurako
@@ -80,3 +79,84 @@ authors:
   - family-names: Hogan
     given-names: Benjamin M.
     orcid: https://orcid.org/0000-0002-0651-7065
+preferred-citation:
+  type: article
+  title: "Hippo signaling regulates Meox1 to control venous sprouting and lymphangiogenesis"
+  journal: "Nature Cardiovascular Research"
+  year: 2026
+  doi: 10.1038/s44161-026-00906-3
+  url: "https://doi.org/10.1038/s44161-026-00906-3"
+  authors:
+    - family-names: Kobayashi
+      given-names: Sakurako
+      orcid: https://orcid.org/0000-0002-9527-2791
+    - family-names: Meier
+      given-names: Michelle
+      orcid: https://orcid.org/0009-0005-5595-3882
+    - family-names: Rondon-Galeano
+      given-names: Maria Cristina
+      orcid: https://orcid.org/0009-0005-7189-0156
+    - family-names: Mason
+      given-names: Elizabeth
+      orcid: https://orcid.org/0000-0002-8823-0024
+    - family-names: Chen
+      given-names: Tyrone
+      orcid: https://orcid.org/0000-0002-9207-0385
+    - family-names: Yu
+      given-names: Hujun
+      orcid: https://orcid.org/0000-0003-3746-0695
+    - family-names: Baltaci
+      given-names: Oguzhan F.
+      orcid: https://orcid.org/0009-0001-5651-1331
+    - family-names: Grimm
+      given-names: Lin
+      orcid: https://orcid.org/0000-0001-7807-2096
+    - family-names: Paterson
+      given-names: Scott
+    - family-names: Dudczig
+      given-names: Stefanie
+      orcid: https://orcid.org/0000-0003-0048-7261
+    - family-names: Nguyen
+      given-names: Phong Dang
+      orcid: https://orcid.org/0000-0003-1889-3276
+    - family-names: Bagwell
+      given-names: Jennifer
+    - family-names: van Impel
+      given-names: Andreas
+      orcid: https://orcid.org/0000-0002-4737-3547
+    - family-names: Cowley
+      given-names: Karla
+    - family-names: Li
+      given-names: Mark
+      orcid: https://orcid.org/0000-0001-6222-4446
+    - family-names: Donskoi
+      given-names: Marina
+    - family-names: Schulte-Merker
+      given-names: Stefan
+    - family-names: Lagendijk
+      given-names: Anne Karine
+      orcid: https://orcid.org/0000-0003-1246-1608
+    - family-names: Simpson
+      given-names: Kaylene
+      orcid: https://orcid.org/0000-0001-9136-1781
+    - family-names: Smith
+      given-names: Kelly A.
+      orcid: https://orcid.org/0000-0002-8283-9760
+    - family-names: Okuda
+      given-names: Kazuhide Shaun
+      orcid: https://orcid.org/0000-0002-8060-0377
+    - family-names: Bagnat
+      given-names: Michel
+      orcid: https://orcid.org/0000-0002-3829-0168
+    - family-names: Ruparelia
+      given-names: Avnika A.
+      orcid: https://orcid.org/0000-0002-1012-0079
+    - family-names: Currie
+      given-names: Peter D.
+      orcid: https://orcid.org/0000-0001-8874-8862
+    - family-names: Cox
+      given-names: Andrew G.
+      orcid: https://orcid.org/0000-0003-4189-9422
+    - family-names: Hogan
+      given-names: Benjamin M.
+      orcid: https://orcid.org/0000-0002-0651-7065
