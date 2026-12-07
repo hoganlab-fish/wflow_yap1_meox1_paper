@@ -16,6 +16,14 @@
     <img src="https://img.shields.io/badge/Website-hoganlab-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website">
 </a>
 
+<a href="https://doi.org/10.1038/s44161-026-00906-3">
+    <img src="https://img.shields.io/badge/Paper-Nat%20Cardiovasc%20Res-C52E2E?style=for-the-badge&logo=doi&logoColor=white" alt="Paper DOI">
+</a>
+
+<a href="https://doi.org/10.5281/zenodo.24945505">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24945505-1682D4?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo DOI">
+</a>
+
 Copyright © 2026 
 <a href="https://orcid.org/0000-0002-9527-2791">Sakurako Kobayashi <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>, 
 <a href="https://orcid.org/0009-0005-5595-3882">Michelle Meier <img alt="ORCID logo" src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" height="16" /></a>, 
